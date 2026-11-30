@@ -1,0 +1,11 @@
+# File sistem operasi
+Thumbs.db
+.DS_Store
+
+# Log dan file rahasia
+*.log
+.env
+*.env
+
+# Pengaturan editor
+.vscode/
